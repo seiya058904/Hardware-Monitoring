@@ -267,7 +267,7 @@ git diff --check
 
 **Interfaces:** invokes `install.sh [--config PATH]`, `main(["--once"])`, `InstanceLock.acquire()`, and `NotificationClient` only through the implemented CLI.
 
-- [ ] Require `C:\Users\admin\AppData\Local\Android\CodexPlatformTools\platform-tools\adb.exe devices -l` to report the Vivo V2158A / PD2158 as `device`; otherwise stop this task without faking results.
+- [ ] Require `<ADB_EXE> devices -l` (for example, `%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe` or `adb` in `PATH`) to report the authorized Android test phone (`<DEVICE_MODEL>`) as `device`; otherwise stop this task without faking results.
 - [ ] Inspect installed Termux, Termux:Boot, and Termux:API package names/versions and verify compatible signing sources before any installation. Record source and SHA-256 for any future approved APK; never install an unknown APK or bypass confirmation.
 - [ ] Push ordinary node files, create an editable device config, run `install.sh`, `monitor_node.py --once`, and limited-log checks. Confirm one PID and no phone listener.
 - [ ] If Android UI control is denied by the environment, record that limitation; do not claim notification visual inspection passed.
