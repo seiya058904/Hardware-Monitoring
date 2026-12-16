@@ -1,8 +1,8 @@
-<h1 align="center">🖥️ Hardware Monitoring</h1>
-
 <p align="center">
-  <img src="readme-cover.svg" width="100%" alt="A conceptual processor and sensor traces in a dark teal palette" />
+  <img src="readme-cover.svg" width="100%" alt="Hardware Monitoring — A live sensor trace at the center of a processor and its pins." />
 </p>
+
+<h1 align="center">🖥️ Hardware Monitoring</h1>
 
 <p align="center">
   <strong>Know what your PC is doing. At a glance.</strong>
